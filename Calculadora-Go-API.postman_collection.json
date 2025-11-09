@@ -1,0 +1,100 @@
+{
+  "info": {
+    "name": "Calculadora Go API (UCompensar)",
+    "_postman_id": "c3bfe3c4-aaaa-bbbb-cccc-1234567890ab",
+    "description": "Colecci\u00f3n para probar endpoints /health, /calc y /stats",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "GET /health",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/health",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "health"
+          ]
+        }
+      }
+    },
+    {
+      "name": "POST /calc (add)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"op\":\"add\",\"a\":5,\"b\":7}"
+        },
+        "url": {
+          "raw": "http://localhost:8080/calc",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "calc"
+          ]
+        }
+      }
+    },
+    {
+      "name": "POST /calc (div)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"op\":\"div\",\"a\":20,\"b\":4}"
+        },
+        "url": {
+          "raw": "http://localhost:8080/calc",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "calc"
+          ]
+        }
+      }
+    },
+    {
+      "name": "GET /stats",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/stats",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "stats"
+          ]
+        }
+      }
+    }
+  ]
+}
